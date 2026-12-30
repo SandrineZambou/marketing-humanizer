@@ -1,0 +1,11 @@
+{
+  "name": "marketing-humanizer",
+  "description": "Make AI marketing copy sound like your brand, not like AI: audit 33 marketing AI tells, rewrite drafts in your voice with every fact kept, and build a measurable voice guide from your own samples.",
+  "version": "1.0.0",
+  "author": {"name": "Sandrine Zambou", "url": "https://github.com/SandrineZambou"},
+  "homepage": "https://github.com/SandrineZambou/marketing-humanizer",
+  "repository": "https://github.com/SandrineZambou/marketing-humanizer",
+  "license": "MIT",
+  "keywords": ["humanizer", "ai-slop", "brand-voice", "copywriting", "marketing", "agent-skills"],
+  "skills": "./skills"
+}

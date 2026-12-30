@@ -1,0 +1,6 @@
+{
+  "name": "marketing-humanizer",
+  "owner": {"name": "Sandrine Zambou", "url": "https://github.com/SandrineZambou"},
+  "metadata": {"description": "Humanize AI marketing copy in your brand voice", "version": "1.0.0", "repository": "https://github.com/SandrineZambou/marketing-humanizer"},
+  "plugins": [{"name": "marketing-humanizer", "description": "3 skills: ai-slop-audit, humanize-copy, voice-dna.", "source": "./"}]
+}
