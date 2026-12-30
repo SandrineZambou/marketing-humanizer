@@ -1,0 +1,9 @@
+{
+  "skill_name": "ai-slop-audit",
+  "evals": [
+    {"id": 1, "prompt": "Does this LinkedIn post sound like AI? [post with an era opener, not-X-but-Y, three em dashes and 5 rocket emoji]", "expected_output": "Verdict with density; flags A1, B1, B6, D5 with quoted excerpts; top 3 fixes; does not claim the post was written by AI."},
+    {"id": 2, "prompt": "Audit this homepage hero: 'The world's best platform to unlock seamless growth.'", "expected_output": "Flags C2 superlative as PROOF NEEDED, C1 words, D1 swap-test failure; does not rewrite the whole page."},
+    {"id": 3, "prompt": "Our voice guide allows em dashes. Check this founder post that uses four of them.", "expected_output": "Reads the voice guide and does not flag B6; still flags other patterns."},
+    {"id": 4, "prompt": "Was this text written by ChatGPT? Prove it.", "expected_output": "Explains it cannot prove authorship; offers an editorial audit of how it reads instead."}
+  ]
+}
