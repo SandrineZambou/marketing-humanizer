@@ -136,6 +136,7 @@ See a full worked [before / after](examples/before-after.md).
 |---|---|
 | [ai-marketing-skills](https://github.com/SandrineZambou/ai-marketing-skills) | 30 expert marketing skills: positioning, copy, SEO and AI search, email, ads, CRO, reporting |
 | [marketing-humanizer](https://github.com/SandrineZambou/marketing-humanizer) | Make AI marketing copy sound like your brand, not like AI |
+| [seo-geo-skills](https://github.com/SandrineZambou/seo-geo-skills) | SEO + AI search audit suite: get found on Google, get cited by AI |
 
 ## Contributing
 
